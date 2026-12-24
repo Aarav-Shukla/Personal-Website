@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180">
+  <rect width="360" height="180" fill="#ede7fa"/>
+  <circle cx="180" cy="91" r="77" fill="#dcd0f7"/>
+  <g stroke="#503784" stroke-width="2" stroke-linejoin="round" fill="#fffaf1">
+    <path d="M52 150h256M39 150h7m268 0h7"/>
+    <path stroke-dasharray="4 4" fill="none" d="M124 78 75 42 47 106l76 20m113-48 49-36 28 64-76 20"/>
+    <path d="M106 145h148v5H106zm6-6h136v6H112zm7-7h122v7H119z"/>
+    <path fill="#aa95da" d="M123 73h114v59H123z"/>
+    <path d="M169 132v-23a11 11 0 0 1 22 0v23zm11-34v34"/>
+    <g transform="translate(122 76)"><path d="M0 0h12v56H0zM-3 0h18v6H-3zm0 50h18v6H-3z"/><path stroke="#ac94db" d="M6 10v36"/></g>
+    <g transform="translate(146 76)"><path d="M0 0h12v56H0zM-3 0h18v6H-3zm0 50h18v6H-3z"/><path stroke="#ac94db" d="M6 10v36"/></g>
+    <g transform="translate(202 76)"><path d="M0 0h12v56H0zM-3 0h18v6H-3zm0 50h18v6H-3z"/><path stroke="#ac94db" d="M6 10v36"/></g>
+    <g transform="translate(226 76)"><path d="M0 0h12v56H0zM-3 0h18v6H-3zm0 50h18v6H-3z"/><path stroke="#ac94db" d="M6 10v36"/></g>
+    <path d="M111 66h138v10H111zM98 66l82-40 82 40z"/>
+    <path fill="none" d="m126 60 54-26 54 26" stroke="#ae8be7"/>
+    <text x="180" y="61" text-anchor="middle" font-family="Georgia,serif" font-size="19" font-weight="bold" stroke="none" fill="#503784">ΦΓΝ</text>
+    <g transform="translate(75 42)"><circle r="17"/><g fill="#f0bd73"><circle cy="-5" r="5"/><path d="M-10 10a10 9 0 0 1 20 0Z"/></g></g>
+    <g transform="translate(47 106)"><circle r="17"/><g fill="#b99bea"><circle cy="-5" r="5"/><path d="M-10 10a10 9 0 0 1 20 0Z"/></g></g>
+    <g transform="translate(285 42)"><circle r="17"/><g fill="#b99bea"><circle cy="-5" r="5"/><path d="M-10 10a10 9 0 0 1 20 0Z"/></g></g>
+    <g transform="translate(313 106)"><circle r="17"/><g fill="#f0bd73"><circle cy="-5" r="5"/><path d="M-10 10a10 9 0 0 1 20 0Z"/></g></g>
+    <path d="M98 99h10m-5-5v10m149-5h10m-5-5v10M130 28h8m-4-4v8"/>
+  </g>
+</svg>

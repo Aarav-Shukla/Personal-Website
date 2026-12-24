@@ -1,0 +1,21 @@
+export type Project = {
+  slug: string;
+  title: string;
+  summary: string;
+  status: string;
+  stack: string[];
+  image?: string;
+  imageAlt?: string;
+  diagram?: string;
+  repo?: string;
+  demo?: string;
+  overview: string;
+  problem?: string;
+  solution?: string;
+  architecture?: string;
+  decisions?: string;
+  challenges?: string;
+  tradeoffs?: string;
+  contributions?: string;
+  results?: string;
+};
